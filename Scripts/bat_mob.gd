@@ -1,6 +1,6 @@
 extends RigidBody2D
 
-@export var start_position: Vector2 = Vector2(-94, -96)
+@export var start_position: Vector2 = Vector2(1550, -96)
 @export var speed: float = 50.0
 @onready var timer: Timer = $Timer
 
@@ -18,7 +18,7 @@ func _physics_process(_delta: float) -> void:
 	# Move at a steady speed; direction is 1 (right) or -1 (left)
 	linear_velocity = Vector2(speed * direction, 0)
 	print(global_position)
-	global_position.y = -97 #Makes sure it's level
+	global_position.y = -103 #Makes sure it's level
 
 func _on_timer_timeout():
 	direction *= -1
